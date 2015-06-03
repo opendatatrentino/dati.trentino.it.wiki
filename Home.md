@@ -13,7 +13,7 @@ Welcome to the dati.trentino.it wiki!
 * [[Using Sentry with Ckan]]
 
 ## Information architecture
-[[Comunweb Information Architecture]] (http://www.comunweb.it/openpa/classes)
+[Comunweb Information Architecture] (http://www.comunweb.it/openpa/classes)
 
 ### Installing on CENTOS
 
@@ -26,8 +26,8 @@ Welcome to the dati.trentino.it wiki!
 ### Useful administration commands & queries
 
 * [[Administration commands and queries]]
-* [[Generate a SSHKey]] (https://help.github.com/articles/generating-ssh-keys/)
-* [[Managing Deploy Keys]] (https://developer.github.com/guides/managing-deploy-keys/)
+* [Generate a SSHKey] (https://help.github.com/articles/generating-ssh-keys/)
+* [Managing Deploy Keys] (https://developer.github.com/guides/managing-deploy-keys/)
 
 
 ### Clients
